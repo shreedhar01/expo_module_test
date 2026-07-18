@@ -1,0 +1,9 @@
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": [
+      "expo.modules.mymodule.MyModule",
+      "expo.modules.mymodule.AnotherModule"
+    ]
+  }
+}
