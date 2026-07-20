@@ -11,6 +11,19 @@ android {
   defaultConfig {
     versionCode 1
     versionName "0.1.0"
+    // Enables the C++ build (CMake) declared below.
+    externalNativeBuild {
+      cmake {
+        cppFlags ""
+      }
+    }
+  }
+  // Points Gradle's native build at our CMakeLists in my-module/cpp.
+  // Path is relative to this module's android/ directory.
+  externalNativeBuild {
+    cmake {
+      path "../cpp/CMakeLists.txt"
+    }
   }
   lintOptions {
     abortOnError false
